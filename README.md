@@ -24,14 +24,6 @@ py agent_data.py
 py bench.py
 ```
 
-Live model mode:
-
-```powershell
-py agent_files.py --live-model --dry-run
-py agent_ops.py --live-model
-py agent_data.py --live-model
-```
-
 Generated outputs are `manifest.csv`, `status_report.md`, `findings.md`, `bench_results.csv`, and JSON traces in `traces/`.
 
 ## 300-word reflection

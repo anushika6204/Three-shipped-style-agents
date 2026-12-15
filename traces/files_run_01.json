@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "answer": "Triaged 8 files.",
+  "steps": 12,
+  "secs": 0.1,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "trace": [
+    {
+      "step": 1,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "List the inbox.",
+      "action": "list_files",
+      "args": {},
+      "answer": "",
+      "observation": "contract_2026.txt\ncontract_nda.txt\ninvoice_1042.txt\ninvoice_1043.txt\nnotes.txt\nphoto_other.txt\nreadme.md\nregions.csv",
+      "observation_source": "environment"
+    },
+    {
+      "step": 2,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Inspect contract_2026.txt.",
+      "action": "peek",
+      "args": {
+        "name": "contract_2026.txt"
+      },
+      "answer": "",
+      "observation": "CONTRACT\\nAgreement between two parties",
+      "observation_source": "environment"
+    },
+    {
+      "step": 3,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify contract_2026.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "contract_2026.txt",
+        "category": "contract"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move contract_2026.txt -> contract/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 4,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify contract_nda.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "contract_nda.txt",
+        "category": "contract"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move contract_nda.txt -> contract/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 5,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify invoice_1042.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "invoice_1042.txt",
+        "category": "invoice"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move invoice_1042.txt -> invoice/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 6,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify invoice_1043.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "invoice_1043.txt",
+        "category": "invoice"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move invoice_1043.txt -> invoice/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 7,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify notes.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "notes.txt",
+        "category": "other"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move notes.txt -> other/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 8,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify photo_other.txt.",
+      "action": "move_file",
+      "args": {
+        "name": "photo_other.txt",
+        "category": "other"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move photo_other.txt -> other/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 9,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify readme.md.",
+      "action": "move_file",
+      "args": {
+        "name": "readme.md",
+        "category": "other"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move readme.md -> other/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 10,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Classify regions.csv.",
+      "action": "move_file",
+      "args": {
+        "name": "regions.csv",
+        "category": "other"
+      },
+      "answer": "",
+      "observation": "[dry-run] would move regions.csv -> other/",
+      "observation_source": "environment"
+    },
+    {
+      "step": 11,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Write the manifest.",
+      "action": "write_manifest",
+      "args": {
+        "rows": "contract_2026.txt,contract\ncontract_nda.txt,contract\ninvoice_1042.txt,invoice\ninvoice_1043.txt,invoice\nnotes.txt,other\nphoto_other.txt,other\nreadme.md,other\nregions.csv,other"
+      },
+      "answer": "",
+      "observation": "manifest.csv written",
+      "observation_source": "environment"
+    },
+    {
+      "step": 12,
+      "goal": "Classify every file in inbox and write manifest.csv.",
+      "thought": "Triage complete.",
+      "action": "final",
+      "args": {},
+      "answer": "Triaged 8 files."
+    }
+  ]
+}

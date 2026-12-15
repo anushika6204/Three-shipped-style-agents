@@ -1,0 +1,4 @@
+{
+  "url": "https://example.com/status",
+  "observation": "denied: example.com not in allowlist"
+}
